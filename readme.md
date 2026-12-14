@@ -1,32 +1,19 @@
-# Curriculum-vitae
+# Sawaiz Syed · Curriculum vitae
 
-Curriculum vitae, formatted with Latex, output in PDF.
+Build from this directory with XeLaTeX (tested with BasicTeX 2026).
 
-## Building
+~~~sh
+xelatex -halt-on-error cv.tex
+xelatex -halt-on-error cv.tex
+~~~
 
-On Ubuntu (or WSL), install texlive-full. This includes all packages and takes about `5gb` to install.
+Edit the role, education, publication and skill files included by cv.tex.
+The research counts use the dated, author-disambiguated INSPIRE-HEP record
+at [sawaizsyed.com/research](https://sawaizsyed.com/research/).
 
-```bash
-sudo apt install texlive-full
-```
+After rebuilding, refresh the copy served by the personal site when both
+repositories are checked out side by side.
 
-Then build using latexmk, using the `-pvc` (PreView Continuously) option.
-
-```bash
-latexmk -pdf -xelatex -pvc paper.tex
-```
-
-Live update PDF vierwe built into Ubuntu.
-
-```bash
-zathura cv.pdf & 
-```
-
-## Required Packages
-- geometry
-- babel
-- fontawesome
-- hyperref
-- fancyhdr
-- resume (see resume.sty file)
-
+~~~sh
+cp cv.pdf ../sawaiz.github.com/cv.pdf
+~~~

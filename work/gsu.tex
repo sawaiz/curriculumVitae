@@ -1,29 +1,8 @@
-\headedsection  % sets the header for the section and includes any subsections
-  {\href{http://phynp6.phy-astr.gsu.edu}{Georgia State University, Nuclear Physics Group}}
-  {\textsc{Atlanta, Georgia}} {
-  \headedsubsection
-    {Lead Hardware Developer}
-    {January 2014 -- present}
-    {\bodytext{Design hardware (EE, layout, and 3D CAD for HV, RF, High-Speed, microcontroller circuits) for manufacture and produce relevant software (web stack and embedded development using C, C++, JS with source control) and documentation. Manage computing recourses (Scientific Linux, Debian, Centos, Arch). Mentor and teach undergraduate physics students at GSU. Manage internal hardware team, and represent group on site at PHENIX, and beamtests.}
-    \textbf{Projects}
-    \begin{itemize}
-      \renewcommand\labelitemi{--}
-      \item \emph{\href{https://github.com/Sawaiz/mppcHighVoltage}{MPPC power supply}:}
-        Precision high voltage boost converter with SPI control coupled with 24-bit ADC for temperature and bias read-back providing closed loop control.
-      \item \emph{\href{https://github.com/Sawaiz/mppcSensor}{MPPC sensor boards}:}
-        Small (25mm $\times$ 7mm) high speed (500Mhz-10Ghz) pre-amplifying and mounting assembly. Interfaced with Cat-5 cable providing power, signal, temperature, and test led control.
-      \item \emph{\href{https://github.com/Sawaiz/mppcInterface}{MPPC Interface}:}
-        Provides power, bias voltage, and other slow control along with high speed signal routing for 8 sensor boards. Multiple boards can be added to a backplane and controlled through a web interface.
-      \item \emph{\href{https://github.com/Sawaiz/scintillatorPanel}{Scintillator Panel}:}
-        Plastic scintillator sheets milled, and embedded with wavelength shifting fiber optic for improved light collection efficiency.
-      \item \emph{\href{https://github.com/Sawaiz/wirelessGeigerCounter}{Wireless Geiger Counter}:}
-        IoT based low cost and power data logging Geiger wand based around the ESP-8266. Logs data locally, or transmits to remote database for radiation monitoring and education.
-      \item \emph{\href{https://github.com/Sawaiz/modularRICH}{mRICH}:}
-        Modular ring imaging Cherenkov detector for the electron ion collider (EIC) project. Provides differentiation between $\pi^\pm$ and $K^\pm$ particles from collisions. Prototype beamtest, Fermilab (April 2016, June 2018).
-      \item \emph{\href{https://github.com/Sawaiz/coincidenceCounter}{Coincidence Counter}:}
-        High speed (ns) signal readout, replacing KMEC crate modules with embedded systems for cosmic ray detection and logging.
-      \item \emph{\href{https://github.com/Sawaiz/modularHodoscope}{Finger Hodoscope}:}
-        Finger scintillators with embedded fibers coupled to MPPC sensors providing position and angle of charged particles. Used for cosmic ray measurements, beamtest, muon tomography.
-    \end{itemize}
-    }
-}
+\role{Georgia State University}{Hardware Developer, Nuclear Physics Group}{Jan 2014 -- present}{Atlanta, Georgia}
+Design electronics for particle detectors, lead hardware development and mentor undergraduate researchers. Write embedded software and document how to build and test each instrument.
+\detail{\textbf{Radiation monitoring.} Designed high-voltage supplies and low-power radio electronics for a \href{https://github.com/sawaiz/wirelessGeigerCounter}{wireless radiation detector network}. Wrote C and C++ software to collect readings from individual sensors.}
+\detail{\textbf{Cosmic rays.} Developed scintillator panels, silicon photomultiplier readout and a \href{https://github.com/sawaiz/coincidenceCounter}{coincidence counter} for cosmic-ray measurements. Now developing \href{https://github.com/muonTelescope/muon3}{Muon3}, a telescope that reuses four sPHENIX detector tiles. An ESP32-S3 timestamps pulses to identify muons crossing multiple tiles.}
+\detail{\textbf{Particle identification.} Worked on the \href{https://indico.cern.ch/event/1094055/contributions/4932206/attachments/2508783/4311502/mRICH_RICH2022_v5.pdf}{modular ring-imaging Cherenkov detector} for the Electron-Ion Collider. Tested prototypes at Fermilab in 2016 and 2018 to distinguish pions from kaons.}
+\detail{\textbf{Collaborations.} Represented the group at PHENIX at Brookhaven National Laboratory. Contributed to sPHENIX electronics and the eRD14 particle identification consortium.}
+\role{Georgia State University}{Teaching Assistant, PHYS 1112K}{Feb -- May 2013}{Atlanta, Georgia}
+Wrote questions to test students' understanding of physics and graded lab reports and exams.
